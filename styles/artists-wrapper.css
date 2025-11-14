@@ -76,7 +76,7 @@ div#artists-info-wrapper-main>div.artist-info-wrapper-center>div.artist-image-bl
 }
 
 div.artist-image-block img {
-    object-fit:cover;
+    object-fit:fill;
 }
 
 @media only screen and (max-width: 1221px) {
@@ -106,6 +106,10 @@ div.artist-image-block img {
     div#artists-info-wrapper-updated>div#artists-info-wrapper-top>div#artists-info-wrapper-top-right-part>div.artist-info-wrapper:last-child {
         /* flex-grow:2; */
         width:60%;
+    }
+
+    div.artist-image-block img {
+        object-fit:contain;
     }
 }
 
@@ -151,5 +155,10 @@ div.artist-image-block img {
         flex-flow:column wrap;
         /* justify-content:center; */
         align-items:center;
+    }
+
+    div#artists-info-wrapper-main>div.artist-info-wrapper-center {
+        width: 70%;
+        margin: auto;
     }
 }
