@@ -120,8 +120,8 @@ div.artist-image-block img {
 
     header>nav {
         width:50%;
-        float:right;
-        clear:both;
+        /* float:right; */
+        /* clear:both; */
         display:grid;
         grid-template-columns:repeat(2, 1fr);
         /* justify-items:end; */

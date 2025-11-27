@@ -1,6 +1,6 @@
 header {
     background-color: #121420;
-    overflow: hidden;
+    /* overflow: hidden; */
     position:sticky;
     top:0;
     margin-bottom:30px;
@@ -40,7 +40,7 @@ header > #logo-wrapper {
 }
 
 header > nav {
-    overflow: hidden;
+    /* overflow: hidden; */
     /* width: 70%; */
     display:flex;
     flex-flow:row wrap;
@@ -51,7 +51,7 @@ header > nav {
 header > nav > .nav-item {
     border-right: 1px solid whitesmoke;
     padding: 5px 20px;
-    float: right;
+    /* float: right; */
 }
 
 header > nav > .nav-item.last-nav-item {
@@ -62,8 +62,13 @@ header > nav > .current-page {
     background-color: #f27022;
 }
 
-@media only screen and (max-width: 888px) {
+@media (max-width: 888px) {
     header > #logo-wrapper {
-        width: 30%;
+        display: none;
+    }
+
+    header>nav {
+        /* float: none; */
+        width: 100% !important;
     }
 }

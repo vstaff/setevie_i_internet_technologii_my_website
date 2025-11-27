@@ -1,16 +1,29 @@
-div#gallery-wrapper {
-    overflow: hidden;
-    /* width: 88%; */
+/* div#gallery-wrapper {
     margin: 0 auto 40px;
 }
 
 div#gallery-wrapper>img, div#gallery-wrapper>div#ver {
-    float:left;
     width:33.3333333333%;
 }
 
 div#gallery-wrapper>img {
-    /* height:300px; */
+} */
+
+div#gallery-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 1rem;
+}
+
+div#gallery-wrapper>img {
+    width:100%;
+}
+
+@media screen and (max-width: 888px) {
+    div#gallery-wrapper>img {
+        width:70%;
+    }
+    
 }
 /* 
 div#gallery-wrapper>img#gallery-image-3, div#gallery-wrapper>img#gallery-image-4 {
