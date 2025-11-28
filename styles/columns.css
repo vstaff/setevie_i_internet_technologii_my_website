@@ -2,7 +2,7 @@ div#artists-info-wrapper {
     width: 80%;
     margin-left: auto;
     margin-right: auto;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 
 ol {
@@ -27,7 +27,7 @@ div#artists-info-wrapper>div.side.side-right {
 }
 
 div#artists-info-wrapper>div.side>div.artist-info-wrapper {
-    overflow: hidden;
+    /* overflow: hidden; */
     margin-bottom: 30px;
 }
 
@@ -54,7 +54,7 @@ div#artists-info-wrapper>div.center-wrapper {
 
 div.center-wrapper>div#main-artist-info {
     margin-bottom:50px;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 
 div.center-wrapper>div#main-artist-info>h3 {
@@ -99,7 +99,7 @@ div.center-wrapper>div#top-short-wrapper>h3 {
 
 div.center-wrapper>div#top-short-wrapper>table {
     /* width:100%; */
-    overflow: auto;
+    /* overflow: auto; */
     border-collapse: collapse;
     margin-bottom:20px;
 }
