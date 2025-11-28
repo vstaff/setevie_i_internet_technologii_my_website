@@ -1,0 +1,9 @@
+body {
+    overflow-x: hidden;
+}
+
+/* @media only screen and (max-width: 992px) {
+    img.card-img-top {
+        width: 100px !important;
+    }
+} */
